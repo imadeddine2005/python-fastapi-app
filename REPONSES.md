@@ -7,6 +7,25 @@
 
 ---
 
+## 📷 Preuves d'Exécution & Captures d'Écran
+
+### 1. Tous les jobs de la matrice (Partie 4 – Exécution finale avec succès)
+Cette capture d'écran présente l'exécution du workflow matriciel avec les 6 combinaisons (`ubuntu-latest` 3.11, 3.12, 3.13, 3.14 et `windows-latest` 3.12, 3.13), toutes validées avec succès.
+
+![Tous les jobs de la matrice](screenshots/capture_actions_matrix_jobs.png)
+
+### 2. Historique complet des runs dans l'onglet Actions
+Historique montrant les différents runs correspondant à chaque partie du TP (matrice de base, include/exclude, fail-fast true, fail-fast false, max-parallel).
+
+![Historique des workflows](screenshots/capture_actions_workflow_runs.png)
+
+### 3. Effet de `fail-fast: true` (Partie 3 – Échec contrôlé)
+Mise en évidence de l'annulation automatique des jobs encore en cours dès la détection du premier échec sur Windows.
+
+![Fail-fast true](screenshots/capture_actions_fail_fast_jobs.png)
+
+---
+
 ## Question 1 (Partie 1 – La matrice de base)
 > **Q1. Combien de jobs sont générés ? Donnez la liste des combinaisons.**
 
